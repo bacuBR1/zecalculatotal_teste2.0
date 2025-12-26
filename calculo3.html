@@ -1,0 +1,68 @@
+<!DOCTYPE HTML>
+     <HTML LANG = "PT-BR">
+<HEAD>
+     <META CHARSET ="UTF-8">
+
+<TITLE> investimento</TITLE>
+<script src="js.js" defer></script>
+</HEAD>
+
+<BODY>
+
+    <button type="button" onclick="comecaragora()">voltar</button>
+
+<span>Digite seu valor de entrada no investimento : </span>
+   <input type = "number"  id = "entrada" min = "0" value = "1">
+   
+
+<br><br>
+
+
+<span>Digite o valor do juros(referente a um mês) : </span>    
+   <input 
+   type = "number" 
+   id = "juros" 
+   min = "0" 
+   value = "1"
+   >
+   
+   
+<br><br>
+
+
+<span>Digite quanto tempo você espera deixar este dinheiro rendendo : </span>    
+   <input 
+   
+   type = "number" 
+   id = "tempo" 
+   min = "0" 
+   value = "1"
+   >
+   
+   
+<br><br>
+
+
+<span>Digite quanto tempo você espera ganhar ao final do investimento : </span>    
+   <input 
+   
+   type = "number" 
+   id = "quantespera" 
+   min = "0" 
+   value = "1"
+   >
+   
+   <br><br><br>
+
+   
+  <button onclick=calcularinvestimentos()>Calcular</button>
+ 
+ 
+ <br>
+
+  <p id="resultado">resultado : </p>
+
+
+</BODY>
+
+</HTML>

@@ -1,0 +1,53 @@
+<!DOCTYPE HTML>
+     <HTML LANG = "PT-BR">
+<HEAD>
+     <META CHARSET ="UTF-8">
+
+<TITLE> compra futuras </TITLE>
+<script src="js.js" defer></script>
+</HEAD>
+
+<BODY>
+
+  <button type="button" onclick="comecaragora()">voltar</button>  
+
+<span>Digite seu orçamento mensal : </span>
+   <input 
+   type = "number"  
+   id = "orcamento" 
+   min = "0" 
+   value = "">
+   
+   
+<br><br>
+
+
+<span>Digite o valor total da compra : </span>    
+   <input 
+   type = "number" 
+   id = "valor" 
+   min = "0" 
+   value = "">
+   
+   
+<br><br>
+
+
+<span>Digite em quantos meses você espera realizar a compra : </span>    
+   <input
+   type = "number" 
+   id = "meses" 
+   min = "0" 
+   value = ""
+   >
+<br><br>
+
+   
+  <button onclick=calcularcomprasfutu()>Calcular</button>
+
+  <p id="resultado">resultado : </p>
+
+
+</BODY>
+
+</HTML>

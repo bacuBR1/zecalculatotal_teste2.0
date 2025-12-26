@@ -1,0 +1,56 @@
+<!DOCTYPE HTML>
+     <HTML LANG = "PT-BR">
+<HEAD>
+     <META CHARSET ="UTF-8">
+
+<TITLE> orçamento mensal  </TITLE>
+<script src="js.js" defer></script>
+
+</HEAD>
+
+<BODY>
+
+    <button type="button" onclick="comecaragora()">voltar</button>
+
+    
+
+<label for="renda">Digite sua renda mensal:</label>
+   <input 
+   type = "number"
+   id = "renda"
+   min = "0" 
+   value = "1"
+   >
+   
+<br><br>
+
+<label for="necessarios">Gastos necessários (aluguel, contas, etc.):</label>    
+   <input 
+   type = "number" 
+   id = "nece" 
+   min = "0" 
+   value = "1"
+   >
+   
+<br><br>
+
+<label for="nnecessarios">Gastos não essenciais (lazer, compras, etc.):</label>
+   <input type = "number" 
+   id = "nnece" 
+   min = "0" 
+   value = "1"
+   >
+   
+<br><br><br>
+
+   
+  <button onclick="calcularorçamento()">Calcular</button>
+  
+  <br>
+
+  <p id="resultado">resultado : </p>
+
+
+</BODY>
+
+</HTML>

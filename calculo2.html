@@ -1,0 +1,50 @@
+<!DOCTYPE HTML>
+     <HTML LANG = "PT-BR">
+<HEAD>
+     <META CHARSET ="UTF-8">
+
+<TITLE> compras parceladas </TITLE>
+<script src="js.js" defer></script>
+
+</HEAD>
+
+<BODY>
+
+   <button type="button" onclick="comecaragora()">voltar</button> 
+
+<span>Digite o valor pago a vista : </span>
+   <input 
+   type = "number"  
+   id = "vista" 
+   min = "0" 
+   value = "">
+   
+<br><br>
+
+<span>Digite o valor de cada parcela : </span>    
+   <input 
+   type = "number" 
+   id = "valor" 
+   min = "0" 
+   value = "">
+     
+<br><br>
+
+<span>Digite em quantas parcelas você pagará : </span>    
+   <input
+   type = "number" 
+   id = "parcelas" 
+   min = "0" 
+   value = ""
+   >
+
+<br><br>
+   
+  <button onclick="calcularcomprasfuturas()">Calcular</button>
+
+  <p id="resultado">resultado : </p>
+
+
+</BODY>
+
+</HTML>

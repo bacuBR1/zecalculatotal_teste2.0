@@ -1,0 +1,25 @@
+body{
+    background: linear-gradient(to right,#47c2f6, #4db2bf)
+}
+.container {
+  display: flex;
+  justify-content: left;
+  margin-top: 350px;
+}
+.box{
+  margin-top: -450px;
+  margin-left: 130px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 50px;
+}
+.botao{
+  font-family: "Montserrat", sans-serif;
+  margin-top: -35px;
+  margin-left: 200px;
+  color: black;
+  padding: 20px 30px;
+  font-size: medium;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
